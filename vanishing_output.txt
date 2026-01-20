@@ -1,0 +1,99 @@
+--- STATUS CODE ---
+200
+
+--- HEADERS ---
+Date: Sat, 17 Jan 2026 07:04:34 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Host: challenge.tcshackquest.com:12960
+X-Powered-By: PHP/8.1.33
+Set-Cookie: PHPSESSID=1a0b4db686ec32dae41f0e57c6496a4f; path=/
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate
+Pragma: no-cache
+
+--- COOKIES ---
+PHPSESSID: 1a0b4db686ec32dae41f0e57c6496a4f
+
+--- CONTENT ---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 600px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            text-align: center;
+        }
+        .login-form {
+            margin-top: 20px;
+        }
+        .login-form input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .login-form button {
+            width: 100%;
+            padding: 10px;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .login-form button:hover {
+            background-color: #218838;
+        }
+        .message {
+            text-align: center;
+            margin-top: 20px;
+        }
+    </style>
+    <script>
+        setInterval(() => {
+            location.reload();
+        }, 5000);
+    </script>
+</head>
+<body>
+
+<div class="container">
+    <h1>Welcome to Our Website</h1>
+    <p>You are currently logged in as a guest user.</p>
+
+    <div class="login-form">
+        <h2>Admin Login</h2>
+        <form method="POST" action="">
+            <input type="text" name="username" placeholder="Enter Username" value="hquser" readonly>
+		<!-- Username="hquser-9bf1345a44970fea" -->
+            <input type="password" name="password" placeholder="Enter Password" value="password" readonly>
+		<!-- Password="f519e49efcf572f4" -->
+            <button type="submit">Login as Admin</button>
+        </form>
+    </div>
+
+    <div class="message" id="message">You are currently logged in as a guest user.</div>
+</div>
+
+</body>
+</html>
